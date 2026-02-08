@@ -1,1 +1,2 @@
 This is fileB
+Let us make a change
